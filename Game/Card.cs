@@ -4,6 +4,7 @@ namespace Casino.Game
 {
     public enum Suit { Clubs, Diamonds, Hearts, Spades }
 
+    //Testkommentar
     public class Card
     {
         public Suit Suit { get; }
